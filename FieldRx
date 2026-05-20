@@ -1,0 +1,22 @@
+field-rx/
+├── app.py                    Flask backend + PDF/shapefile/harvest routes
+├── requirements.txt          Dependencies (flask, reportlab, pyshp, gunicorn)
+├── Dockerfile                Production container
+├── docker-compose.yml        One-command deploy
+├── .dockerignore
+├── mrtn/
+│   ├── calculator.py         MRTN quadratic-plateau model (IL/MO/AR)
+│   ├── benchmark.py          Regional benchmark data
+│   └── __init__.py
+├── static/
+│   ├── css/style.css         Warm harvest UI
+│   └── js/app.js             Wizard, live ratio, harvest recording, exports
+└── templates/
+    └── index.html            Full single-page app
+
+unzip FieldRx.zip
+cd field-rx
+pip install -r requirements.txt
+python app.py          # dev
+# or
+docker compose up --build   # production
