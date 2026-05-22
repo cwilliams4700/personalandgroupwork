@@ -27,3 +27,7 @@ python app.py                  # → http://localhost:5000
 
 # Production (Docker)
 docker compose up --build      # gunicorn, 2 workers, SQLite volume mount
+
+Yield = base + b·N − c·N²   (for N ≤ plateau)
+Economic optimum: EONR = (b − price_ratio) / (2c)
+where price_ratio = N_price / grain_price
