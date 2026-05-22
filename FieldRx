@@ -20,3 +20,10 @@ pip install -r requirements.txt
 python app.py          # dev
 # or
 docker compose up --build   # production
+
+# Development
+pip install -r requirements.txt
+python app.py                  # → http://localhost:5000
+
+# Production (Docker)
+docker compose up --build      # gunicorn, 2 workers, SQLite volume mount
